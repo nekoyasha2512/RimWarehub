@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimWarehubExample_MedicineCabinet.label>藥品櫃</RimWarehubExample_MedicineCabinet.label>
+  <RimWarehubExample_MedicineCabinet.description>收納藥品的櫃子，可以放 8 疊。</RimWarehubExample_MedicineCabinet.description>
+  <RimWarehubExample_LargeLoadingCabinet.label>大型裝卸櫃</RimWarehubExample_LargeLoadingCabinet.label>
+  <RimWarehubExample_LargeLoadingCabinet.description>兩格寬的裝卸櫃，可以放 20 疊。\n\n移除模組之前請先把物品取出，否則裡面的物品會消失。</RimWarehubExample_LargeLoadingCabinet.description>
+</LanguageData>

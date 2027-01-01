@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>RimWarehub_Controller</defName>
+    <label>warehouse controller</label>
+    <description>The core of a warehouse network. Each controller runs one network. Link cabinets and wall terminals to it to view, tidy and trade everything together. Works on a single map and needs no power.\n\nIf the controller is destroyed, stored items are not affected. Build a new one and link again.</description>
+    <thingClass>RimWarehub.Building_WarehubController</thingClass>
+    <designationCategory>RimWarehub</designationCategory>
+    <uiOrder>2060</uiOrder>
+    <replaceTags>
+      <li>RimWarehub_Controller</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>RimWarehub/Buildings/Controller/Controller</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <damageData>
+        <rect>(0.05,0.05,0.9,0.9)</rect>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToBuild>2000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Mass>30</Mass>
+    </statBases>
+    <costList>
+      <Steel>100</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+    <researchPrerequisites>
+      <li>Smithing</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>RimWarehub_Terminal</defName>
+    <label>wall terminal</label>
+    <description>A wall-mounted access point for a warehouse network. Pawns haul items here and they are sorted into the linked cabinets. When it is closer, pawns also pick up work materials here. You can open it to take items out. Several pawns can use it at once.</description>
+    <thingClass>RimWarehub.Building_WarehubTerminal</thingClass>
+    <designationCategory>RimWarehub</designationCategory>
+    <uiOrder>2061</uiOrder>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <replaceTags>
+      <li>RimWarehub_Terminal</li>
+    </replaceTags>
+    <tickerType>Normal</tickerType>
+    <!-- 貼圖的方向是「螢幕面對的方向」，和原版牆掛物的朝向（面對牆）相反，由 Graphic_WarehubTerminal 對調 -->
+    <graphicData>
+      <texPath>RimWarehub/Buildings/Terminal/Terminal</texPath>
+      <graphicClass>RimWarehub.Graphic_WarehubTerminal</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <passability>Standable</passability>
+    <pathCost>0</pathCost>
+    <rotatable>true</rotatable>
+    <canOverlapZones>true</canOverlapZones>
+    <terrainAffordanceNeeded IsNull="True" />
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>800</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Mass>5</Mass>
+    </statBases>
+    <costList>
+      <Steel>30</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <building>
+      <isEdifice>false</isEdifice>
+      <isAttachment>true</isAttachment>
+      <blueprintClass>Blueprint_Build</blueprintClass>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+      <fixedStorageSettings>
+        <filter>
+          <categories>
+            <li>Root</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <priority>Preferred</priority>
+        <filter>
+          <categories>
+            <li>Root</li>
+          </categories>
+          <disallowedCategories>
+            <li>Chunks</li>
+          </disallowedCategories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+    <inspectorTabs>
+      <li>ITab_Storage</li>
+    </inspectorTabs>
+    <placeWorkers>
+      <li>Placeworker_AttachedToWall</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>Smithing</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- 裝卸櫃：沿用原版運輸艙的裝載方式，不屬於網路。其他模組可以繼承 RimWarehub_LoadingCabinetBase，用 <modExtensions Inherit="False"> 換容量。 -->
+  <ThingDef Name="RimWarehub_LoadingCabinetBase" ParentName="BuildingBase">
+    <defName>RimWarehub_LoadingCabinet</defName>
+    <label>loading cabinet</label>
+    <description>A cabinet that pawns load with items you choose. Holds 8 stacks. Loaded items are set aside: they are not counted as resources and are not used for work. Not part of any warehouse network.\n\nUnload it before removing the RimWarehub mod, or the items inside will be lost.</description>
+    <thingClass>Building</thingClass>
+    <designationCategory>RimWarehub</designationCategory>
+    <uiOrder>2062</uiOrder>
+    <replaceTags>
+      <li>RimWarehub_LoadingCabinet</li>
+    </replaceTags>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>RimWarehub/Buildings/LoadingCabinet/LoadingCabinet</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <damageData>
+        <rect>(0.05,0.05,0.9,0.9)</rect>
+      </damageData>
+    </graphicData>
+    <size>(1,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <castEdgeShadows>true</castEdgeShadows>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <stuffCategories>
+      <li>Metallic</li>
+      <li>Woody</li>
+    </stuffCategories>
+    <costStuffCount>50</costStuffCount>
+    <costList>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>1000</WorkToBuild>
+      <Flammability>1.0</Flammability>
+      <Mass>15</Mass>
+    </statBases>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Transporter">
+        <massCapacity>999999</massCapacity>
+        <max1PerGroup>true</max1PerGroup>
+        <canChangeAssignedThingsAfterStarting>true</canChangeAssignedThingsAfterStarting>
+        <showMassInInspectString>false</showMassInInspectString>
+      </li>
+      <li Class="RimWarehub.CompProperties_WarehubLoadingCabinet" />
+    </comps>
+    <researchPrerequisites>
+      <li>ComplexFurniture</li>
+    </researchPrerequisites>
+    <modExtensions>
+      <li Class="RimWarehub.WarehubLoadingCabinetExtension">
+        <stacksPerCell>8</stacksPerCell>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

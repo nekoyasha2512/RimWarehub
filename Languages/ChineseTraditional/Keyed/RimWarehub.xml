@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimWarehub_CapacityUsed>用量：{0} / {1}</RimWarehub_CapacityUsed>
+  <RimWarehub_FridgeCooling>櫃內冷藏中：{0}</RimWarehub_FridgeCooling>
+  <RimWarehub_FridgeNoPower>未冷藏（沒有電力）</RimWarehub_FridgeNoPower>
+  <RimWarehub_FridgeResetTempDesc>把目標溫度重設為冰箱的預設溫度。</RimWarehub_FridgeResetTempDesc>
+  <RimWarehub_LinkNetwork>連結網路</RimWarehub_LinkNetwork>
+  <RimWarehub_LinkNetworkDesc>選擇要連結的倉儲網路，或取消連結。同時選取多座裝置時會一起連結。</RimWarehub_LinkNetworkDesc>
+  <RimWarehub_LinkAllOnMap>連結全部裝置</RimWarehub_LinkAllOnMap>
+  <RimWarehub_LinkAllOnMapDesc>把這張地圖上所有還沒連結的倉儲裝置連結到這個網路。已連結其他網路的裝置不受影響。</RimWarehub_LinkAllOnMapDesc>
+  <RimWarehub_LinkedCount>已將 {0} 座裝置連結到{1}。</RimWarehub_LinkedCount>
+  <RimWarehub_Unlink>取消連結</RimWarehub_Unlink>
+  <RimWarehub_NotLinked>未連結網路</RimWarehub_NotLinked>
+  <RimWarehub_NoNetworks>沒有可用的倉儲網路（需要先建造倉儲控制器）</RimWarehub_NoNetworks>
+  <RimWarehub_DefaultNetworkName>網路 #{0}</RimWarehub_DefaultNetworkName>
+  <RimWarehub_NetworkNameLine>網路：{0}</RimWarehub_NetworkNameLine>
+  <RimWarehub_NetworkOffline>網路：{0}（離線）</RimWarehub_NetworkOffline>
+  <RimWarehub_LinkedTo>網路：{0}</RimWarehub_LinkedTo>
+  <RimWarehub_NetworkStorages>已連結的儲存櫃：{0}</RimWarehub_NetworkStorages>
+  <RimWarehub_NetworkUsage>網路用量：{0} / {1}</RimWarehub_NetworkUsage>
+  <RimWarehub_RenameNetwork>重新命名網路</RimWarehub_RenameNetwork>
+  <RimWarehub_Organize>整理網路</RimWarehub_Organize>
+  <RimWarehub_OrganizeDesc>把網路內同種、未滿的堆疊合併，空出欄位。只合併同一張地圖上的物品。</RimWarehub_OrganizeDesc>
+  <RimWarehub_OrganizeResult>整理完成：合併 {0} 次，空出 {1} 個欄位。</RimWarehub_OrganizeResult>
+  <RimWarehub_OpenTerminal>使用終端</RimWarehub_OpenTerminal>
+  <RimWarehub_OpenTerminalDesc>查看網路內的物品並取出。取出的物品會放在終端旁邊。</RimWarehub_OpenTerminalDesc>
+  <RimWarehub_TerminalUsers>允許使用</RimWarehub_TerminalUsers>
+  <RimWarehub_TerminalUsersDesc>選擇哪些單位可以使用這座終端存放與領取物品。不影響玩家自己從終端取出物品。</RimWarehub_TerminalUsersDesc>
+  <RimWarehub_TerminalUsersAll>全部</RimWarehub_TerminalUsersAll>
+  <RimWarehub_TerminalUsersLine>允許使用：{0}</RimWarehub_TerminalUsersLine>
+  <RimWarehub_TerminalUsersNone>已禁止所有單位使用</RimWarehub_TerminalUsersNone>
+  <RimWarehub_UserColonist>殖民者</RimWarehub_UserColonist>
+  <RimWarehub_UserMechanoid>機械體</RimWarehub_UserMechanoid>
+  <RimWarehub_UserAnimal>動物</RimWarehub_UserAnimal>
+  <RimWarehub_UserOther>其他</RimWarehub_UserOther>
+  <RimWarehub_OpenContents>查看內容</RimWarehub_OpenContents>
+  <RimWarehub_OpenContentsDesc>開啟內容視窗，查看櫃子裡的物品。</RimWarehub_OpenContentsDesc>
+  <RimWarehub_OpenNetwork>查看網路</RimWarehub_OpenNetwork>
+  <RimWarehub_OpenNetworkDesc>開啟內容視窗，查看整個網路的物品。</RimWarehub_OpenNetworkDesc>
+  <RimWarehub_SortName>依名稱</RimWarehub_SortName>
+  <RimWarehub_SortCount>依數量</RimWarehub_SortCount>
+  <RimWarehub_SortValue>依價值</RimWarehub_SortValue>
+  <RimWarehub_SortCategory>依分類</RimWarehub_SortCategory>
+  <RimWarehub_ViewGrid>顯示：方格</RimWarehub_ViewGrid>
+  <RimWarehub_ViewList>顯示：清單</RimWarehub_ViewList>
+  <RimWarehub_ColName>名稱</RimWarehub_ColName>
+  <RimWarehub_ColCount>數量</RimWarehub_ColCount>
+  <RimWarehub_ColValue>價值</RimWarehub_ColValue>
+  <RimWarehub_Location>所在位置</RimWarehub_Location>
+  <RimWarehub_LocationMulti>{0} 座櫃子</RimWarehub_LocationMulti>
+  <RimWarehub_SelectStorage>選取所在的櫃子</RimWarehub_SelectStorage>
+  <RimWarehub_TakeOne>取出 1 個</RimWarehub_TakeOne>
+  <RimWarehub_TakeStack>取出一疊（{0}）</RimWarehub_TakeStack>
+  <RimWarehub_TakeAll>全部取出（{0}）</RimWarehub_TakeAll>
+  <RimWarehub_TakeCustom>取出指定數量…</RimWarehub_TakeCustom>
+  <RimWarehub_ShowInfo>顯示資訊</RimWarehub_ShowInfo>
+  <RimWarehub_TipCount>數量：{0}，總價值：{1}</RimWarehub_TipCount>
+  <RimWarehub_TipClickMenu>點擊開啟選單</RimWarehub_TipClickMenu>
+  <RimWarehub_FooterKinds>{0} 種，共 {1} 件</RimWarehub_FooterKinds>
+  <RimWarehub_Empty>沒有物品</RimWarehub_Empty>
+  <RimWarehub_ForbidExtracted>取出的物品設為禁止</RimWarehub_ForbidExtracted>
+  <RimWarehub_TabAll>全部</RimWarehub_TabAll>
+  <RimWarehub_LoadTitle>裝載裝卸櫃</RimWarehub_LoadTitle>
+  <RimWarehub_LoadSpace>可用空間：{0} / {1}</RimWarehub_LoadSpace>
+  <RimWarehub_LoadOverCapacity>超過可用空間：選了 {0} 疊，最多 {1} 疊。</RimWarehub_LoadOverCapacity>
+  <RimWarehub_TradeLinked>可用的網路：{0}</RimWarehub_TradeLinked>
+</LanguageData>

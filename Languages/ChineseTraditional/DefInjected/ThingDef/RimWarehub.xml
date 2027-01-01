@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimWarehub_GeneralCabinet.label>一般儲存櫃</RimWarehub_GeneralCabinet.label>
+  <RimWarehub_GeneralCabinet.description>收納原料、製成品、藥品與其他一般物品的封閉式櫃子，可以放 8 疊。櫃內的物品不會顯示在地圖上，不會風化，也不會受到傷害。</RimWarehub_GeneralCabinet.description>
+  <RimWarehub_GeneralCabinetLarge.label>大型一般儲存櫃</RimWarehub_GeneralCabinetLarge.label>
+  <RimWarehub_GeneralCabinetLarge.description>兩格寬的封閉式櫃子，收納一般物品，可以放 16 疊。櫃內的物品不會顯示在地圖上，不會風化，也不會受到傷害。</RimWarehub_GeneralCabinetLarge.description>
+  <RimWarehub_ArmoryCabinet.label>軍械櫃</RimWarehub_ArmoryCabinet.label>
+  <RimWarehub_ArmoryCabinet.description>有槍架的加固櫃子，收納武器，可以放 20 件。</RimWarehub_ArmoryCabinet.description>
+  <RimWarehub_WardrobeCabinet.label>衣物櫃</RimWarehub_WardrobeCabinet.label>
+  <RimWarehub_WardrobeCabinet.description>有吊桿與層架的櫃子，收納衣物，可以放 20 件。</RimWarehub_WardrobeCabinet.description>
+  <RimWarehub_ArmorCabinet.label>裝甲櫃</RimWarehub_ArmorCabinet.label>
+  <RimWarehub_ArmorCabinet.description>收納高科技戰鬥護甲與頭盔的維護櫃，可以放 20 件。預設的儲存優先度比衣物櫃高，所以高科技護甲會優先放到這裡。</RimWarehub_ArmorCabinet.description>
+  <RimWarehub_MiscCabinet.label>雜物櫃</RimWarehub_MiscCabinet.label>
+  <RimWarehub_MiscCabinet.description>收納笨重物品的大型櫃子：打包的家具、書籍，以及石塊（需要自己允許）。可以放 20 件。</RimWarehub_MiscCabinet.description>
+  <RimWarehub_FridgeCabinet.label>冰箱</RimWarehub_FridgeCabinet.label>
+  <RimWarehub_FridgeCabinet.description>需要電力的櫃子，讓食物與其他會腐壞的物品保持低溫，可以放 8 疊。只冷卻櫃子裡面，不會改變房間溫度。可以允許存放屍體，總重量最多 500 公斤。沒有電力時停止冷藏。</RimWarehub_FridgeCabinet.description>
+  <RimWarehub_Controller.label>倉儲控制器</RimWarehub_Controller.label>
+  <RimWarehub_Controller.description>倉儲網路的核心，一座控制器就是一個網路。把儲存櫃與牆掛終端連結到控制器後，就能一起查看、整理與交易。只在同一張地圖內運作，不需要電力。\n\n控制器被摧毀時，存放的物品不受影響，重新建造再連結即可。</RimWarehub_Controller.description>
+  <RimWarehub_Terminal.label>牆掛終端</RimWarehub_Terminal.label>
+  <RimWarehub_Terminal.description>掛在牆上的倉儲網路出入口。小人把物品搬到這裡，就會自動分配到已連結的儲存櫃；距離比較近時，小人也會從這裡拿工作材料。你可以打開它取出物品。多位小人可以同時使用。</RimWarehub_Terminal.description>
+  <RimWarehub_LoadingCabinet.label>裝卸櫃</RimWarehub_LoadingCabinet.label>
+  <RimWarehub_LoadingCabinet.description>由小人裝入你指定物品的櫃子，可以放 8 疊。裝進去的物品會另外保管：不列入資源統計，也不會被拿去工作。不屬於任何倉儲網路。\n\n移除 RimWarehub 模組之前請先把物品取出，否則裡面的物品會消失。</RimWarehub_LoadingCabinet.description>
+</LanguageData>

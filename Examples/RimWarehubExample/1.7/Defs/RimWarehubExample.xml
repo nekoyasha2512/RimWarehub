@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 新的櫃型只要 XML：繼承 RimWarehub 的基底，filterRule 填自己註冊的規則名稱 -->
+  <ThingDef ParentName="RimWarehub_CabinetBase">
+    <defName>RimWarehubExample_MedicineCabinet</defName>
+    <label>medicine cabinet</label>
+    <description>A cabinet for medicine. Holds 8 stacks.</description>
+    <replaceTags>
+      <li>RimWarehubExample_MedicineCabinet</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>RimWarehub/Buildings/GeneralCabinet/GeneralCabinet</texPath>
+    </graphicData>
+    <costStuffCount>40</costStuffCount>
+    <costList>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <!-- 要換掉基底的設定時一定要 Inherit="False"，否則會有兩個擴充 -->
+    <modExtensions Inherit="False">
+      <li Class="RimWarehub.WarehubStorageExtension">
+        <capacityMode>Stacks</capacityMode>
+        <hideStoredItems>true</hideStoredItems>
+        <filterRule>RimWarehubExample_Medicine</filterRule>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="RimWarehub_LoadingCabinetBase">
+    <defName>RimWarehubExample_LargeLoadingCabinet</defName>
+    <label>large loading cabinet</label>
+    <description>A wide loading cabinet. Holds 20 stacks.\n\nUnload it before removing the mod, or the items inside will be lost.</description>
+    <replaceTags Inherit="False">
+      <li>RimWarehubExample_LargeLoadingCabinet</li>
+    </replaceTags>
+    <graphicData>
+      <drawSize>(2,1)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <costStuffCount>90</costStuffCount>
+    <modExtensions Inherit="False">
+      <li Class="RimWarehub.WarehubLoadingCabinetExtension">
+        <stacksPerCell>10</stacksPerCell>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ResearchProjectDef>
+    <defName>RimWarehubExample_CabinetExpansion</defName>
+    <label>cabinet expansion</label>
+    <description>Rearrange the inside of storage cabinets. Every cabinet holds 4 more slots per tile.</description>
+    <baseCost>600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>ComplexFurniture</li>
+    </prerequisites>
+    <researchViewX>4.00</researchViewX>
+    <researchViewY>5.80</researchViewY>
+  </ResearchProjectDef>
+
+</Defs>

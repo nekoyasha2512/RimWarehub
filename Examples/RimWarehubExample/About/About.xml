@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RimWarehub Example</name>
+  <author>MatchaNeko</author>
+  <packageId>MatchaNeko.RimWarehubExample</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>MatchaNeko.RimWarehub</packageId>
+      <displayName>RimWarehub</displayName>
+      <downloadUrl>https://steamcommunity.com/app/294100/workshop/</downloadUrl>
+      <steamWorkshopUrl>https://steamcommunity.com/app/294100/workshop/</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>MatchaNeko.RimWarehub</li>
+  </loadAfter>
+  <description>RimWarehub 的範例附加模組，示範怎麼用公開 API 與 XML 擴充：藥品櫃（自訂分類規則）、提高容量的研究（容量修正器）、內容視窗的砲彈分頁、2×1 的大型裝卸櫃。給模組作者參考，一般遊玩不需要啟用。
+
+Example add-on for RimWarehub. Shows how to extend it with the public API and XML: a medicine cabinet (custom filter rule), a research project that raises capacity (capacity modifier), a shells tab in the contents window and a 2x1 loading cabinet. For mod authors; not needed for normal play.</description>
+</ModMetaData>

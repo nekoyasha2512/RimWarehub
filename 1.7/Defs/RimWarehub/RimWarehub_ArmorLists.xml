@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    裝甲櫃的白名單與黑名單（defName 字串，沒有安裝的模組不會報錯）。
+    沒有列在這裡的服裝照規則判斷：科技等級太空時代以上、外層／頭部／中層、利器防護 50% 以上。
+    黑名單優先於白名單。其他模組可以另外新增 WarehubArmorListDef。
+  -->
+  <RimWarehub.WarehubArmorListDef>
+    <defName>RimWarehub_ArmorList_Core</defName>
+    <label>core armor list</label>
+    <whitelist>
+      <li>Apparel_PowerArmor</li>
+      <li>Apparel_PowerArmorHelmet</li>
+      <li>Apparel_ArmorRecon</li>
+      <li>Apparel_ArmorHelmetRecon</li>
+      <li>Apparel_ArmorCataphract</li>
+      <li>Apparel_ArmorHelmetCataphract</li>
+      <li>Apparel_ArmorLocust</li>
+      <li>Apparel_ArmorMarineGrenadier</li>
+      <li>Apparel_ArmorCataphractPhoenix</li>
+      <li>Apparel_MechlordSuit</li>
+      <li>Apparel_ArmorHelmetMechlordHelmet</li>
+      <li>Apparel_ArmorHelmetMechCommander</li>
+      <li>Apparel_Vacsuit</li>
+      <li>Apparel_VacsuitHelmet</li>
+      <li>Apparel_VacsuitChildren</li>
+      <li>MTOEWY_NightwingSuit</li>
+      <li>Nr_PowerArmor</li>
+      <li>Nr_PowerArmorHelmet</li>
+      <li>Epona_Apparel_ArmorPowerBase</li>
+      <li>Epona_Apparel_PowerArmor</li>
+      <li>Epona_Apparel_PowerArmorMunition</li>
+      <li>Epona_Apparel_ImperatorPowerArmorFitted</li>
+      <li>Epona_Apparel_Hat_ImperatorPowerArmorHa</li>
+      <li>Epona_Apparel_Hat_RoyalPowerHelmet</li>
+    </whitelist>
+    <blacklist />
+  </RimWarehub.WarehubArmorListDef>
+</Defs>

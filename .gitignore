@@ -1,0 +1,5 @@
+# 每次建置或啟動遊戲都會重新產生
+_build/build_log.txt
+load_profile.txt
+*.tmp
+*.pdb

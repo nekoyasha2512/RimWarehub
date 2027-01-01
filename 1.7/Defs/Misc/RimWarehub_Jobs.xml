@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 小人先到牆掛終端取出要用的東西，再繼續原本的工作 -->
+  <JobDef>
+    <defName>RimWarehub_FetchFromTerminal</defName>
+    <driverClass>RimWarehub.JobDriver_FetchFromTerminal</driverClass>
+    <reportString>fetching TargetA from TargetB.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+
+</Defs>

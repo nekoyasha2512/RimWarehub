@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimWarehub_CapacityUsed>Used: {0} / {1}</RimWarehub_CapacityUsed>
+  <RimWarehub_FridgeCooling>Cabinet temperature: {0}</RimWarehub_FridgeCooling>
+  <RimWarehub_FridgeNoPower>Not cooling (no power)</RimWarehub_FridgeNoPower>
+  <RimWarehub_FridgeResetTempDesc>Reset the target temperature to the fridge cabinet's default.</RimWarehub_FridgeResetTempDesc>
+  <RimWarehub_LinkNetwork>Link to network</RimWarehub_LinkNetwork>
+  <RimWarehub_LinkNetworkDesc>Choose a warehouse network to link to, or unlink. When several devices are selected, all of them are linked at once.</RimWarehub_LinkNetworkDesc>
+  <RimWarehub_LinkAllOnMap>Link all devices</RimWarehub_LinkAllOnMap>
+  <RimWarehub_LinkAllOnMapDesc>Link every unlinked warehouse device on this map to this network. Devices linked to other networks are not affected.</RimWarehub_LinkAllOnMapDesc>
+  <RimWarehub_LinkedCount>Linked {0} devices to {1}.</RimWarehub_LinkedCount>
+  <RimWarehub_Unlink>Unlink</RimWarehub_Unlink>
+  <RimWarehub_NotLinked>Not linked to a network</RimWarehub_NotLinked>
+  <RimWarehub_NoNetworks>No warehouse network available (build a warehouse controller first)</RimWarehub_NoNetworks>
+  <RimWarehub_DefaultNetworkName>Network #{0}</RimWarehub_DefaultNetworkName>
+  <RimWarehub_NetworkNameLine>Network: {0}</RimWarehub_NetworkNameLine>
+  <RimWarehub_NetworkOffline>Network: {0} (offline)</RimWarehub_NetworkOffline>
+  <RimWarehub_LinkedTo>Network: {0}</RimWarehub_LinkedTo>
+  <RimWarehub_NetworkStorages>Linked cabinets: {0}</RimWarehub_NetworkStorages>
+  <RimWarehub_NetworkUsage>Network usage: {0} / {1}</RimWarehub_NetworkUsage>
+  <RimWarehub_RenameNetwork>Rename network</RimWarehub_RenameNetwork>
+  <RimWarehub_Organize>Organize network</RimWarehub_Organize>
+  <RimWarehub_OrganizeDesc>Merge partial stacks of the same item in the network to free up slots. Only items on the same map are merged.</RimWarehub_OrganizeDesc>
+  <RimWarehub_OrganizeResult>Organized: {0} merges, {1} slots freed.</RimWarehub_OrganizeResult>
+  <RimWarehub_OpenTerminal>Use terminal</RimWarehub_OpenTerminal>
+  <RimWarehub_OpenTerminalDesc>View the items in the network and take them out. Items are placed next to the terminal.</RimWarehub_OpenTerminalDesc>
+  <RimWarehub_TerminalUsers>Allowed users</RimWarehub_TerminalUsers>
+  <RimWarehub_TerminalUsersDesc>Choose which units may use this terminal to store and fetch items. This does not affect items you take out yourself.</RimWarehub_TerminalUsersDesc>
+  <RimWarehub_TerminalUsersAll>everyone</RimWarehub_TerminalUsersAll>
+  <RimWarehub_TerminalUsersLine>Allowed users: {0}</RimWarehub_TerminalUsersLine>
+  <RimWarehub_TerminalUsersNone>No units may use this terminal</RimWarehub_TerminalUsersNone>
+  <RimWarehub_UserColonist>Colonists</RimWarehub_UserColonist>
+  <RimWarehub_UserMechanoid>Mechanoids</RimWarehub_UserMechanoid>
+  <RimWarehub_UserAnimal>Animals</RimWarehub_UserAnimal>
+  <RimWarehub_UserOther>Others</RimWarehub_UserOther>
+  <RimWarehub_OpenContents>View contents</RimWarehub_OpenContents>
+  <RimWarehub_OpenContentsDesc>Open a window listing the items in this cabinet.</RimWarehub_OpenContentsDesc>
+  <RimWarehub_OpenNetwork>View network</RimWarehub_OpenNetwork>
+  <RimWarehub_OpenNetworkDesc>Open a window listing all items in the network.</RimWarehub_OpenNetworkDesc>
+  <RimWarehub_SortName>By name</RimWarehub_SortName>
+  <RimWarehub_SortCount>By count</RimWarehub_SortCount>
+  <RimWarehub_SortValue>By value</RimWarehub_SortValue>
+  <RimWarehub_SortCategory>By category</RimWarehub_SortCategory>
+  <RimWarehub_ViewGrid>View: grid</RimWarehub_ViewGrid>
+  <RimWarehub_ViewList>View: list</RimWarehub_ViewList>
+  <RimWarehub_ColName>Name</RimWarehub_ColName>
+  <RimWarehub_ColCount>Count</RimWarehub_ColCount>
+  <RimWarehub_ColValue>Value</RimWarehub_ColValue>
+  <RimWarehub_Location>Location</RimWarehub_Location>
+  <RimWarehub_LocationMulti>{0} cabinets</RimWarehub_LocationMulti>
+  <RimWarehub_SelectStorage>Select its cabinet</RimWarehub_SelectStorage>
+  <RimWarehub_TakeOne>Take 1</RimWarehub_TakeOne>
+  <RimWarehub_TakeStack>Take a stack ({0})</RimWarehub_TakeStack>
+  <RimWarehub_TakeAll>Take all ({0})</RimWarehub_TakeAll>
+  <RimWarehub_TakeCustom>Take a custom amount...</RimWarehub_TakeCustom>
+  <RimWarehub_ShowInfo>Show information</RimWarehub_ShowInfo>
+  <RimWarehub_TipCount>Count: {0}, total value: {1}</RimWarehub_TipCount>
+  <RimWarehub_TipClickMenu>Click for options</RimWarehub_TipClickMenu>
+  <RimWarehub_FooterKinds>{0} kinds, {1} items in total</RimWarehub_FooterKinds>
+  <RimWarehub_Empty>No items</RimWarehub_Empty>
+  <RimWarehub_ForbidExtracted>Forbid extracted items</RimWarehub_ForbidExtracted>
+  <RimWarehub_TabAll>All</RimWarehub_TabAll>
+  <RimWarehub_LoadTitle>Load loading cabinet</RimWarehub_LoadTitle>
+  <RimWarehub_LoadSpace>Free space: {0} / {1}</RimWarehub_LoadSpace>
+  <RimWarehub_LoadOverCapacity>Over capacity: {0} stacks selected, {1} at most.</RimWarehub_LoadOverCapacity>
+  <RimWarehub_TradeLinked>Networks in range: {0}</RimWarehub_TradeLinked>
+</LanguageData>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RimWarehub</name>
+  <author>MatchaNeko</author>
+  <packageId>MatchaNeko.RimWarehub</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+  </loadAfter>
+  <description>邊緣倉儲（RimWarehub）
+
+以原版機制為基礎的倉儲擴充：
+- 儲存櫃：一格可以放多疊物品，物品收在櫃子裡，不顯示在地圖上、不受損。有一般、大型、軍械、衣物、裝甲、雜物櫃與冰箱。
+- 倉儲網路：一座控制器就是一個網路，把櫃子連結起來，一次查看、整理全部物品。
+- 牆掛終端：小人把物品送進終端就會自動分配到櫃子，工作時也能就近從終端拿材料；玩家可以從終端取出物品。
+- 軌道交易：控制器在軌道貿易信標範圍內時，整個網路的物品都可以交易。
+- 裝卸櫃：先選好要裝的物品，讓小人裝載；櫃內物品不計入資源。
+
+小人的搬運與工作沿用原版規則；連結終端後，走終端的實際路程比走櫃子短時，小人會改從終端存取物品。
+
+附加模組「RimWarehub: Applied RimEnergy（邊緣倉儲：應用能源）」會另外提供能源與數位化儲存。
+
+----------------------------------------
+
+RimWarehub expands storage using the game's own mechanics:
+- Storage cabinets hold several stacks per tile. Stored items are hidden from the map and protected. General, large, armory, wardrobe, armor, misc cabinets and a fridge.
+- Warehouse network: one controller is one network. Link cabinets to view and tidy everything at once.
+- Wall terminal: pawns haul items into a terminal and they are sorted into cabinets. Pawns can also pick up work materials there, and you can take items out.
+- Orbital trade: with a controller in range of an orbital trade beacon, the whole network can be traded.
+- Loading cabinet: choose items and let pawns load them. Loaded items are not counted as resources.
+
+Hauling and work follow the vanilla rules. Once a terminal is linked, pawns store and fetch items through it whenever that walk is shorter than the walk to the cabinet.
+
+The add-on "RimWarehub: Applied RimEnergy" will add energy and digital storage.</description>
+</ModMetaData>

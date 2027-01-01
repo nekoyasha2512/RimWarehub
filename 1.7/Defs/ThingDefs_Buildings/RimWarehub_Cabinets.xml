@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 所有儲存櫃的基底。其他模組要做新櫃子時繼承這裡，並用 <modExtensions Inherit="False"> 換掉設定。 -->
+  <ThingDef Name="RimWarehub_CabinetBase" ParentName="ShelfBase" Abstract="True">
+    <thingClass>RimWarehub.Building_WarehubStorage</thingClass>
+    <designationCategory>RimWarehub</designationCategory>
+    <drawerType>MapMeshOnly</drawerType>
+    <rotatable>true</rotatable>
+    <size>(1,1)</size>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <damageData>
+        <rect>(0.05,0.05,0.9,0.9)</rect>
+      </damageData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>900</WorkToBuild>
+      <Mass>12</Mass>
+    </statBases>
+    <building>
+      <maxItemsInCell>8</maxItemsInCell>
+      <defaultStorageSettings>
+        <priority>Preferred</priority>
+      </defaultStorageSettings>
+    </building>
+    <modExtensions>
+      <li Class="RimWarehub.WarehubStorageExtension">
+        <capacityMode>Stacks</capacityMode>
+        <hideStoredItems>true</hideStoredItems>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef Name="RimWarehub_GeneralCabinetBase" ParentName="RimWarehub_CabinetBase" Abstract="True">
+    <modExtensions Inherit="False">
+      <li Class="RimWarehub.WarehubStorageExtension">
+        <capacityMode>Stacks</capacityMode>
+        <hideStoredItems>true</hideStoredItems>
+        <filterRule>General</filterRule>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- 單件櫃：武器、衣物這類不能堆疊的物品，每格 20 件 -->
+  <ThingDef Name="RimWarehub_ItemCabinetBase" ParentName="RimWarehub_CabinetBase" Abstract="True">
+    <costStuffCount>40</costStuffCount>
+    <costList>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <building>
+      <maxItemsInCell>20</maxItemsInCell>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="RimWarehub_GeneralCabinetBase">
+    <defName>RimWarehub_GeneralCabinet</defName>
+    <label>storage cabinet</label>
+    <description>A closed cabinet for raw materials, manufactured goods, medicine and other general items. Holds 8 stacks. Stored items are hidden from the map, do not deteriorate and cannot be damaged while inside.</description>
+    <replaceTags>
+      <li>RimWarehub_GeneralCabinet</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>RimWarehub/Buildings/GeneralCabinet/GeneralCabinet</texPath>
+    </graphicData>
+    <costStuffCount>40</costStuffCount>
+    <costList>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+  </ThingDef>
+
+  <ThingDef ParentName="RimWarehub_GeneralCabinetBase">
+    <defName>RimWarehub_GeneralCabinetLarge</defName>
+    <label>large storage cabinet</label>
+    <description>A wide closed cabinet for general items. Holds 16 stacks across two tiles. Stored items are hidden from the map, do not deteriorate and cannot be damaged while inside.</description>
+    <replaceTags>
+      <li>RimWarehub_GeneralCabinetLarge</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>RimWarehub/Buildings/GeneralCabinetLarge/GeneralCabinetLarge</texPath>
+      <drawSize>(2,1)</drawSize>
+    </graphicData>
+    <size>(2,1)</size>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>1600</WorkToBuild>
+      <Mass>22</Mass>
+    </statBases>
+    <costStuffCount>75</costStuffCount>
+    <costList>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+  </ThingDef>
+
+  <ThingDef ParentName="RimWarehub_ItemCabinetBase">
+    <defName>RimWarehub_ArmoryCabinet</defName>
+    <label>armory cabinet</label>
+    <description>A reinforced cabinet with racks for weapons. Holds 20 weapons.</description>
+    <replaceTags>
+      <li>RimWarehub_ArmoryCabinet</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>RimWarehub/Buildings/ArmoryCabinet/ArmoryCabinet</texPath>
+    </graphicData>
+    <modExtensions Inherit="False">
+      <li Class="RimWarehub.WarehubStorageExtension">
+        <capacityMode>Items</capacityMode>
+        <hideStoredItems>true</hideStoredItems>
+        <filterRule>Armory</filterRule>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="RimWarehub_ItemCabinetBase">
+    <defName>RimWarehub_WardrobeCabinet</defName>
+    <label>wardrobe cabinet</label>
+    <description>A cabinet with hangers and shelves for apparel. Holds 20 pieces of apparel.</description>
+    <replaceTags>
+      <li>RimWarehub_WardrobeCabinet</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>RimWarehub/Buildings/WardrobeCabinet/WardrobeCabinet</texPath>
+    </graphicData>
+    <modExtensions Inherit="False">
+      <li Class="RimWarehub.WarehubStorageExtension">
+        <capacityMode>Items</capacityMode>
+        <hideStoredItems>true</hideStoredItems>
+        <filterRule>Wardrobe</filterRule>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="RimWarehub_ItemCabinetBase">
+    <defName>RimWarehub_ArmorCabinet</defName>
+    <label>armor cabinet</label>
+    <description>A maintenance cabinet for advanced combat armor and helmets. Holds 20 pieces. Its default storage priority is higher than the wardrobe cabinet, so advanced armor goes here first.</description>
+    <replaceTags>
+      <li>RimWarehub_ArmorCabinet</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>RimWarehub/Buildings/ArmorCabinet/ArmorCabinet</texPath>
+    </graphicData>
+    <costList Inherit="False">
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <building>
+      <defaultStorageSettings>
+        <priority>Important</priority>
+      </defaultStorageSettings>
+    </building>
+    <modExtensions Inherit="False">
+      <li Class="RimWarehub.WarehubStorageExtension">
+        <capacityMode>Items</capacityMode>
+        <hideStoredItems>true</hideStoredItems>
+        <filterRule>Armor</filterRule>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="RimWarehub_ItemCabinetBase">
+    <defName>RimWarehub_MiscCabinet</defName>
+    <label>misc cabinet</label>
+    <description>A heavy container for bulky things: minified furniture, books and, if you allow them, chunks. Holds 20 items.</description>
+    <replaceTags>
+      <li>RimWarehub_MiscCabinet</li>
+    </replaceTags>
+    <graphicData>
+      <texPath>RimWarehub/Buildings/MiscCabinet/MiscCabinet</texPath>
+    </graphicData>
+    <building>
+      <defaultStorageSettings>
+        <priority>Normal</priority>
+      </defaultStorageSettings>
+    </building>
+    <modExtensions Inherit="False">
+      <li Class="RimWarehub.WarehubStorageExtension">
+        <capacityMode>Items</capacityMode>
+        <hideStoredItems>true</hideStoredItems>
+        <filterRule>Misc</filterRule>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="RimWarehub_CabinetBase">
+    <defName>RimWarehub_FridgeCabinet</defName>
+    <label>fridge cabinet</label>
+    <description>A powered cabinet that keeps food and other perishables cold. Holds 8 stacks. Only the inside is cooled; the room temperature does not change. Corpses can be allowed, up to 500 kg in total. Stops cooling without power.</description>
+    <replaceTags>
+      <li>RimWarehub_FridgeCabinet</li>
+    </replaceTags>
+    <researchPrerequisites Inherit="False">
+      <li>AirConditioning</li>
+    </researchPrerequisites>
+    <graphicData>
+      <texPath>RimWarehub/Buildings/FridgeCabinet/FridgeCabinet</texPath>
+    </graphicData>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>40</costStuffCount>
+    <costList>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>120</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_TempControl">
+        <compClass>RimWarehub.CompWarehubFridgeTemp</compClass>
+        <defaultTargetTemperature>-2</defaultTargetTemperature>
+      </li>
+    </comps>
+    <modExtensions Inherit="False">
+      <li Class="RimWarehub.WarehubStorageExtension">
+        <capacityMode>Stacks</capacityMode>
+        <hideStoredItems>true</hideStoredItems>
+        <filterRule>Fridge</filterRule>
+        <coolTemperature>-2</coolTemperature>
+        <maxCorpseMassPerCell>500</maxCorpseMassPerCell>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>
